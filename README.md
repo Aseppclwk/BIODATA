@@ -4,7 +4,7 @@ berisikan biodata tentang diriku
 
 ## Tentang Saya
 - 🌱 Sedang belajar: Arduino, IoT, dan Cloud Computing
-- 💼 Pekerjaan: Mahasiswa / Developer
+- 💼 Pekerjaan: Pelajar / Developer
 - 📫 Email: apriliatmand@gmail.com
 - 🌍 Lokasi: SMK NEGERI 1 BANYUMAS
 
